@@ -1,0 +1,18 @@
+/* The brand, in one place. Change a color or font here and the whole site follows.
+   Stand-in choices until the company name and brand kit are picked. */
+@font-face { font-family: Londrina; src: url(londrina.woff2) format("woff2"); font-weight: 900; font-display: swap; }
+@font-face { font-family: Atkinson; src: url(atkinson.woff2) format("woff2"); font-weight: 400 700; font-display: swap; }
+:root {
+  --main: #ffbf2e;        /* the room behind the door, buttons */
+  --main-light: #ffd05e;  /* a button with the mouse on it */
+  --main-dark: #b87a00;   /* the edge under a button */
+  --ink: #0a3335;         /* words and dark sections */
+  --ink-light: #14585b;
+  --ink-dark: #031a1b;
+  --teal: #0b6468;        /* the door */
+  --sky: #cfe4ea;         /* page background */
+  --paper: #f6fbfc;
+  --red: #a80d1c;         /* leaves, and mistakes in a form */
+  --head: Londrina, Impact, sans-serif;
+  --text: Atkinson, system-ui, sans-serif;
+}

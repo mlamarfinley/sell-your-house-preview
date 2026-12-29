@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b6468">
+<title>For buyers | [Company name]</title>
+<meta name="description" content="Buying houses in metro Atlanta? Tell us what you’re looking for.">
+<link rel="preload" href="londrina.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="brand.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="buyers">
+<main>
+  <section class="want">
+    <p class="name"><a href="./">[Company name]</a><a href="./">Selling a house?</a></p>
+    <h1>What are you looking&nbsp;for?</h1>
+    <p class="lead">Tell us what you buy in metro Atlanta. When something fits, we’ll email you.</p>
+    <form data-kind="buyer" novalidate>
+      <fieldset class="wide"><legend>Where?</legend>
+        <label><input type="checkbox" name="areas" value="South DeKalb"><span>South DeKalb</span></label>
+        <label><input type="checkbox" name="areas" value="Clayton County"><span>Clayton County</span></label>
+        <label><input type="checkbox" name="areas" value="Southwest Atlanta"><span>Southwest Atlanta</span></label>
+        <label><input type="checkbox" name="areas" value="Anywhere in metro Atlanta"><span>Anywhere in metro Atlanta</span></label>
+      </fieldset>
+      <fieldset class="wide"><legend>How much work will you take on?</legend>
+        <label><input type="radio" name="work" value="A little"><span>A little</span></label>
+        <label><input type="radio" name="work" value="A lot"><span>A lot</span></label>
+        <label><input type="radio" name="work" value="Any"><span>Any</span></label>
+      </fieldset>
+      <fieldset class="wide"><legend>How do you pay?</legend>
+        <label><input type="radio" name="pays" value="Cash"><span>Cash</span></label>
+        <label><input type="radio" name="pays" value="Loan"><span>Loan</span></label>
+        <label><input type="radio" name="pays" value="Either"><span>Either</span></label>
+      </fieldset>
+      <div class="field"><label for="top">Most you’d pay (optional)</label><input id="top" name="top_price" inputmode="numeric" placeholder="$"></div>
+      <div class="field"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required></div>
+      <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+      <div class="send"><button>Put me on the list</button><p class="msg" role="status"></p></div>
+    </form>
+  </section>
+</main>
+<footer>
+  <p><strong>[Company name]</strong><br>[mailing address]</p>
+  <p>[business phone]<br>[business email]<br><a href="./">Sell a house</a></p>
+  <p>We’re not real estate agents.<br>We don’t sell your information, and we’ll delete it if you ask. <a href="./#stop">Stop our messages</a></p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
